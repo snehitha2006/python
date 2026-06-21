@@ -1,4 +1,4 @@
-#program to store book details abd print them 
+#program to store book details and print them 
 bcode="b101"#initialization
 bno=1
 bname="harry potter"
